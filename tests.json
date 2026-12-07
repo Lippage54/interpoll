@@ -5,9 +5,26 @@
     "file": "tests/hydro.json"
   },
     {
-    "id": "geo",
-    "title": "География",
-    "file": "tests/geo.json"
+    "id": "history",
+    "title": "История",
+    "file": "tests/history.json"
+  },
+  {
+    "id": "anatomy_part_1",
+    "title": "Анатомия(часть 1)",
+    "file": "tests/anatomy_part_1.json"
+  },
+
+  {
+    "id": "anatomy_part_2",
+    "title": "Анатомия(часть 2)",
+    "file": "tests/anatomy_part_2.json"
+  },
+
+  {
+    "id": "anatomy_part_3",
+    "title": "Анатомия(часть 3)",
+    "file": "tests/anatomy_part_3.json"
   },
     {
     "id": "stroimat",
