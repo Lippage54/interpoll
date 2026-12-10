@@ -9,6 +9,11 @@
     "title": "История",
     "file": "tests/history.json"
   },
+    {
+    "id": "akt",
+    "title": "История",
+    "file": "tests/akt.json"
+  },
   {
     "id": "anatomy_part_1",
     "title": "Анатомия(часть 1)",
