@@ -10,8 +10,13 @@
     "file": "tests/history.json"
   },
     {
+    "id": "srkp",
+    "title": "СРКП",
+    "file": "tests/srkp.json"
+  },
+    {
     "id": "akt",
-    "title": "АКТ",
+    "title": "История",
     "file": "tests/akt.json"
   },
   {
