@@ -15,6 +15,11 @@
     "file": "tests/srkp.json"
   },
     {
+    "id": "kivr",
+    "title": "Комплексное использование водных ресурсов",
+    "file": "tests/kivr.json"
+  },
+    {
     "id": "akt",
     "title": "История",
     "file": "tests/akt.json"
