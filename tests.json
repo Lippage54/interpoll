@@ -4,6 +4,11 @@
     "title": "Гидравлика",
     "file": "tests/hydro.json"
   },
+  {
+    "id": "philosophy",
+    "title": "Философия",
+    "file": "tests/philosophy.json"
+  },
     {
     "id": "history",
     "title": "История",
