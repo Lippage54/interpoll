@@ -15,6 +15,11 @@
     "file": "tests/history.json"
   },
     {
+    "id": "ikt",
+    "title": "ИКТ",
+    "file": "tests/ikt.json"
+  },
+    {
     "id": "srkp",
     "title": "СРКП",
     "file": "tests/srkp.json"
