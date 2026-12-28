@@ -15,6 +15,11 @@
     "file": "tests/history.json"
   },
     {
+    "id": "microbiology",
+    "title": "Микробиология",
+    "file": "tests/microbiology.json"
+  },
+    {
     "id": "ikt",
     "title": "ИКТ",
     "file": "tests/ikt.json"
